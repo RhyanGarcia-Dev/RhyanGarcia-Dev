@@ -2,6 +2,12 @@
 
 🎓 Estudante de Engenharia de Software — acabei de concluir o **1º período** e estou construindo minha base, um projeto de cada vez.
 
+## 💭 Minha história
+
+Sempre gostei de tecnologia. Desde cedo, os filmes que envolviam tecnologia, lógica e matemática me prendiam de um jeito diferente: eu queria entender como aquilo funcionava por trás da tela, como um problema complicado vira uma solução elegante.
+
+Essa curiosidade foi crescendo e, junto com o gosto por lógica e matemática, me levou direto para a **Engenharia de Software**. Hoje estou no começo dessa jornada, transformando aquela fascinação de espectador em habilidade de verdade — estudando, praticando e construindo, período a período.
+
 Aqui é meu laboratório público: guardo o que estudo, o que pratico e o que aprendo no caminho. Cada repositório tem um README explicando o que é, como rodar e o que tirei da experiência.
 
 ## 🌱 Momento atual
