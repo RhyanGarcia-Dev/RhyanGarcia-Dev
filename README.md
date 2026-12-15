@@ -10,6 +10,7 @@ Aqui é meu laboratório público: guardo o que estudo, o que pratico e o que ap
 - Aprendendo a versionar e organizar projetos com Git e GitHub
 
 ## 🛠️ Linguagens e ferramentas
+![Portugol](https://img.shields.io/badge/Portugol-l%C3%B3gica-green?style=flat-square)
 ![C++](https://img.shields.io/badge/C%2B%2B-base-blue?style=flat-square&logo=cplusplus&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-iniciando-orange?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-iniciando-black?style=flat-square&logo=github&logoColor=white)
