@@ -1,12 +1,21 @@
 # Olá, eu sou o Rhyan Garcia 👋
 
-Estudante de Engenharia de Software.
+🎓 Estudante de Engenharia de Software — acabei de concluir o **1º período** e estou construindo minha base, um projeto de cada vez.
 
-Aqui guardo meus projetos de estudo e prática. Cada repositório tem um README explicando o que é, como rodar e o que aprendi.
+Aqui é meu laboratório público: guardo o que estudo, o que pratico e o que aprendo no caminho. Cada repositório tem um README explicando o que é, como rodar e o que tirei da experiência.
 
-## O que estou estudando
-- Fundamentos de programação e desenvolvimento de software
-- Construindo projetos para aprender na prática
+## 🌱 Momento atual
+- Base de lógica e fundamentos da computação
+- Primeiros passos no desenvolvimento de software
+- Aprendendo a versionar e organizar projetos com Git e GitHub
 
-## Projetos
+## 🎯 Para onde estou indo
+- Transformar os estudos da faculdade em projetos reais
+- Escrever código cada vez mais limpo e organizado
+- Construir um portfólio que mostre minha evolução período a período
+
+## 🚀 Projetos
 - Em breve: primeiro projeto publicado aqui.
+
+---
+*Começando agora, mas com constância: é assim que se constrói um engenheiro de software.*
