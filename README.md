@@ -27,8 +27,5 @@ Aqui é meu laboratório público: guardo o que estudo, o que pratico e o que ap
 ## 🚀 Projetos
 - Em breve: primeiro projeto publicado aqui.
 
-## 📫 Redes sociais
-[![Instagram](https://img.shields.io/badge/Instagram-%40rhyan.gaarcia-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/rhyan.gaarcia)
-
 ---
 *Começando agora, mas com constância: é assim que se constrói um engenheiro de software.*
