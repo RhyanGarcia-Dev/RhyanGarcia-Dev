@@ -1,6 +1,6 @@
 # Olá, eu sou o Rhyan Garcia 👋
 
-Estudante de Engenharia de Software, de Itaobim, MG.
+Estudante de Engenharia de Software.
 
 Aqui guardo meus projetos de estudo e prática. Cada repositório tem um README explicando o que é, como rodar e o que aprendi.
 
