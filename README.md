@@ -1,7 +1,5 @@
 # Olá, eu sou o Rhyan Garcia 👋
 
-🎓 Estudante de Engenharia de Software — acabei de concluir o **1º período** e estou construindo minha base, um projeto de cada vez.
-
 ## 💭 Minha história
 
 Sempre gostei de tecnologia. Desde cedo, os filmes que envolviam tecnologia, lógica e matemática me prendiam de um jeito diferente: eu queria entender como aquilo funcionava por trás da tela, como um problema complicado vira uma solução elegante.
